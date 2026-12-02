@@ -47,6 +47,44 @@
 | [User-Age-API](https://github.com/Praveens0310/User-Age-API) | Go + GoFiber REST API on PostgreSQL that calculates user age on the fly — API-key auth and OWASP Top 10 hardening. |
 | [Jira & Confluence — SLA Analytics](https://github.com/Praveens0310/jira-confluence-sla-analytics) | A real Atlassian Cloud project — Scrum board, Sprint 1, PRD and sprint plan in Confluence. [🔴 Atlassian site](https://praveensaxenawork.atlassian.net) |
 
+## 📁 More Projects
+
+### 📊 Data & BI
+
+- [Crypto Market Tracker](https://github.com/Praveens0310/crypto-market-tracker) — Daily crypto tracker: live prices, 24h volume and liquidity for the top 20 assets (CoinGecko API), with a Streamlit dashboard. [🔴 Live site](https://praveens0310.github.io/crypto-market-tracker/)
+- [Customer Support Ticket Analytics](https://github.com/Praveens0310/Customer-Support-Ticket-Analytics) — Python ETL to SQLite, SQL KPI queries and an interactive dashboard over the 8,200-ticket dataset.
+- [Power BI Performance Tuning Case Study](https://github.com/Praveens0310/power-bi-performance-tuning-case-study) — 5 genuine DAX optimisations over the SLA Analytics model, before/after outputs verified identical.
+- [Power Query Data Cleaning & Transformations](https://github.com/Praveens0310/power-query-data-cleaning-transformations) — Power Query (M) cleaning over messy ticket data: dedup, mixed date formats, merge, unpivot and a calendar table.
+- [Looker Studio SLA Dashboard](https://github.com/Praveens0310/looker-studio-sla-dashboard) — Looker Studio SLA dashboard spec on the 8,200-ticket dataset (report spec + Sheets-ready data; the live report itself isn't built yet).
+- [Data Science Workshop Responses](https://github.com/Praveens0310/Data-Science-Workshop-Responses) — Data analytics project from technical training: analysing workshop survey responses.
+
+### 🤖 AI / ML
+
+- [Bird Identification System](https://github.com/Praveens0310/bird_identification_system) — Bird species classification with deep learning (CNN).
+- [Smart Classroom Assistant](https://github.com/Praveens0310/smart_classroom_assistant) — Facial-recognition classroom attendance (CNN + EfficientNetB0) with a Streamlit UI.
+- [Fin-Sense AI — Intelligent Personal Finance Platform](https://github.com/Praveens0310/Fin-Sense-AI_An-Intelligent-Personal-and-Investment-Finance-Platform) — Full-stack AI personal finance platform (Next.js, Supabase, Prisma, Clerk, Gemini) — tutorial-based build.
+- [LLM Bias Comparison Study](https://github.com/Praveens0310/llm-bias-comparison-study) — LLM bias comparison across demographic groups, names and languages (mock + Groq targets).
+- [AI Image Generation & Annotation](https://github.com/Praveens0310/ai-image-generation-annotation) — Generate images with Pollinations.ai and label them like an annotator, with a Streamlit UI. [🔴 Live demo](https://ehgznwyvgkiapwmtmq9yzk.streamlit.app/)
+- [Batch Image Editor & Annotator](https://github.com/Praveens0310/batch-image-editor-annotator) — Pillow batch tool: resize, crop, watermark and add bounding-box annotations.
+
+### 🗄️ Backend & Databases
+
+- [PL/SQL Order Management](https://github.com/Praveens0310/plsql-order-management) — Oracle PL/SQL order management: transactional package, audit trigger and scheduler job, tested on Oracle 23ai Free.
+- [Snowflake Sales Warehouse](https://github.com/Praveens0310/snowflake-sales-warehouse) — Snowflake RAW → STAGING → MARTS with streams, tasks and data-quality checks.
+- [ETL Environment Migration](https://github.com/Praveens0310/etl-environment-migration) — Migrate ETL jobs, SQL queries and reports from dev to staging with verification and rollback (MySQL).
+- [E-commerce Sales & Inventory Tracking — MySQL](https://github.com/Praveens0310/E-commerce_Sales_and_Inventory_Tracking-MySQL) — MySQL e-commerce analytics: customer lifetime value, margins and stockout risk.
+
+### ⚙️ Automation & Ops
+
+- [Excel VBA Report Automation](https://github.com/Praveens0310/excel-vba-report-automation) — Excel VBA monthly sales report automator: clean data, formatted report, PivotTable and email summary in one click.
+- [SLA Analytics SOP & Process Documentation](https://github.com/Praveens0310/sla-analytics-sop-and-process-documentation) — SOP, process map and UAT checklist for the SLA Analytics workflow.
+- [SLA Analytics User Stories](https://github.com/Praveens0310/sla-analytics-user-stories) — 12 user stories with acceptance criteria and a sprint plan for the SLA Analytics project.
+- [Fin-Sense AI BRD](https://github.com/Praveens0310/fin-sense-ai-brd) — Business requirements document for Fin-Sense AI: 33 functional + 10 non-functional requirements.
+- [AI Employee Ops Agent](https://github.com/Praveens0310/ai-employee-ops-agent) — AI ops agent triaging across ClickUp and Google Workspace, with human approvals and an audit log.
+- [ClickUp Ops Automation](https://github.com/Praveens0310/clickup-ops-automation) — ClickUp auto-assign, reminders, escalation and daily digest.
+- [Google Workspace Report Automation](https://github.com/Praveens0310/google-workspace-report-automation) — Weekly report across Sheets → Docs → Gmail → Drive.
+- [ProxyM Admin & Backend](https://github.com/Praveens0310/ProxyM-admin-and-backend) — Proxy manager: Flutter client + Laravel 12 API.
+
 ## 📊 GitHub Stats
 
 ![Praveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Praveens0310&show_icons=true&theme=tokyonight)
