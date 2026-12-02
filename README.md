@@ -60,6 +60,11 @@
 
 ### 🤖 AI / ML
 
+- [Chat With Your PDF](https://github.com/Praveens0310/chat-with-pdf-langchain) — Chat with multiple PDFs using LangChain, FAISS and Streamlit — upload PDFs and ask questions with conversation history.
+- [AI Resume Analyzer](https://github.com/Praveens0310/ai-resume-analyzer-ats) — ATS score, matched/missing keywords and suggestions for a resume vs job description, with a Streamlit UI.
+- [AI Research Agent](https://github.com/Praveens0310/ai-research-agent) — Enter a topic and it searches the web and synthesises a sourced research report (Streamlit + CLI).
+- [AI Email Assistant](https://github.com/Praveens0310/ai-email-assistant) — Draft, reply and summarise emails with tone control (Streamlit, optional OpenAI + optional read-only Gmail).
+- [AI Code Reviewer](https://github.com/Praveens0310/ai-code-reviewer) — Static analysis + optional LLM review for bugs, security and style, with Streamlit UI and CLI.
 - [Bird Identification System](https://github.com/Praveens0310/bird_identification_system) — Bird species classification with deep learning (CNN).
 - [Smart Classroom Assistant](https://github.com/Praveens0310/smart_classroom_assistant) — Facial-recognition classroom attendance (CNN + EfficientNetB0) with a Streamlit UI.
 - [Fin-Sense AI — Intelligent Personal Finance Platform](https://github.com/Praveens0310/Fin-Sense-AI_An-Intelligent-Personal-and-Investment-Finance-Platform) — Full-stack AI personal finance platform (Next.js, Supabase, Prisma, Clerk, Gemini) — tutorial-based build.
