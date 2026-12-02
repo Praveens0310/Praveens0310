@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="profile.png" width="160" height="160" style="border-radius: 50%" alt="Praveen Saxena">
   <h1>Hi, I'm Praveen Saxena 👋</h1>
   <p><strong>B.Tech CSE (AI) '26 · Data Analyst · Power BI, SQL & Python</strong></p>
   <p>Turning messy data into decisions — dashboards, DAX, and applied AI.</p>
